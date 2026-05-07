@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist } from "next/font/google";
 import "./globals.css";
 
@@ -11,12 +11,18 @@ export const metadata: Metadata = {
   title: "FishNotes",
   description: "Fishing knowledge log — track your trips, spots, and what worked",
   manifest: "/manifest.json",
-  themeColor: "#0284c7",
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
     title: "FishNotes",
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#0284c7",
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 1,
 };
 
 export default function RootLayout({
